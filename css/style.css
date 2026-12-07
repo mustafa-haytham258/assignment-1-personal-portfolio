@@ -1,0 +1,246 @@
+ * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #f3f6fa;
+}
+
+.container {
+  width: 80%;         
+  margin: 30px auto;  
+}
+ .main-badg{
+ text-align: center;
+  background-color: #154372;
+  color: white;
+  padding: 35px 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+.main-badg p{
+
+  margin-bottom: 20px;
+}
+
+.main-badg a{
+   
+  color: white;
+  text-decoration: none;
+  background-color: #265585;
+  border: 1px solid #48739f;
+  padding: 6px 16px;
+  margin: 4px;
+  border-radius: 20px;
+}
+.about-me{
+background-color:  white ;
+  padding: 28px 32px;
+  margin-bottom: 20px;
+border-radius: 12px;
+}
+span{
+  color: #0b66b2;
+}
+.about-me h2{
+  color:#265585;
+  padding-bottom: 10px;
+}
+hr {
+  border: 1px solid #e5e9f0;
+  margin-bottom: 20px;
+}
+.about-me .text-ofAbout p{
+  padding-bottom: 15px ;
+}
+.about-me .text-ofAbout button{
+   background-color: #0b66b2;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.first-img{ 
+  display: inline-block ;
+ margin-right: 25px;
+
+}
+.first-img img{
+   width: 120px;             
+  height: 120px;          
+  border-radius: 50%; 
+     
+}
+  .about-me .text-ofAbout  {
+   display: inline-block;
+  width: 70%;
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+.My-skills{
+  background-color:  white ;
+  padding: 28px 32px;
+  margin-bottom: 20px;
+border-radius: 12px;
+}
+.My-skills p {
+  margin-bottom: 15px;
+}
+.My-skills h2{
+  color:#265585;
+  
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+.My-skills h3{
+  color: #0b66b2;
+  margin-bottom: 10px; 
+}
+.html{
+   display: inline-block;
+  vertical-align: top;
+  width: 22.5%;
+  height: 130px;
+  padding: 20px 18px;
+  margin-right: 2%;
+  background-color: #f8fbff;
+  border: 1px solid #e6edf5;
+  border-radius: 10px;
+}
+
+.CSS3{
+ display: inline-block;
+  vertical-align: top;
+  width: 22.5%;
+  height: 130px;
+  padding: 20px 18px;
+  margin-right: 2%;
+  background-color: #f8fbff;
+  border: 1px solid #e6edf5;
+  border-radius: 10px;
+}
+
+
+.javascript{
+   display: inline-block;
+  vertical-align: top;
+  width: 22.5%;
+  height: 130px;
+  padding: 20px 18px;
+  margin-right: 2%;
+  background-color: #f8fbff;
+  border: 1px solid #e6edf5;
+  border-radius: 10px;
+}
+
+
+.react{
+   display: inline-block;
+  vertical-align: top;
+  width: 22.5%;
+  height: 130px;
+  padding: 20px 18px;
+  margin-right: 0;
+  background-color: #f8fbff;
+  border: 1px solid #e6edf5;
+  border-radius: 10px;
+}
+
+.Experience {
+  background-color: white;
+  padding: 28px 32px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+.Experience h2 {
+  color: #265585;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.techcorp-solutions, .digital-agency-pro {
+  background-color: #fafcff;
+  border: 1px solid #e5eaf2;
+  border-left: 4px solid #1a6fb5;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.exp-img {
+  display: inline-block;
+  margin-right: 16px;
+}
+
+.exp-img img {
+  width: 55px;
+  height: 55px;
+  padding: 6px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.exp-info {
+  display: inline-block;
+}
+
+.exp-info h4 {
+  font-size: 15px;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+}
+
+.exp-info .company {
+  font-size: 13px;
+  font-weight: bold;
+  color: #1a6fb5;
+  margin: 0 0 6px 0;
+}
+
+.exp-info .date {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0;
+}
+
+.exp-desc {
+  margin-top: 16px;
+  font-size: 13px;
+  color: #334155;
+}
+.contact{
+  background-color:  #154372;
+  color: white;
+  padding: 35px 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}.contact button{
+  display: inline-block;
+  background-color: #265585;
+  color: #ffffff;
+  border: 1px solid #48739f;
+  padding: 8px 16px;
+  margin-right: 8px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.contact h2{
+   padding-bottom: 10px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #356392;
+}
+.contact p{
+  margin-bottom: 20px  ;
+}
+.final-badg{
+  background-color: #08182b;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+   border-radius: 6px;
+}
